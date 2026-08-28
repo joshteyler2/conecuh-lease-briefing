@@ -1,0 +1,10 @@
+.DS_Store
+.pytest_cache/
+.venv/
+__pycache__/
+*.pyc
+
+# OGB records must be obtained and retained locally under OGB's terms.
+local_ogb/
+private_sources/
+

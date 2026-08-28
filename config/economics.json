@@ -1,0 +1,51 @@
+{
+  "cutoff_date": "2026-08-28",
+  "status": "screening_assumptions_not_operator_afe",
+  "baseline": {
+    "wti_per_bbl": 65.39,
+    "transport_differential_per_bbl": 4.0,
+    "federal_royalty_fraction": 0.125,
+    "alabama_tax_fraction_placeholder": 0.08,
+    "oil_variable_opex_per_bbl": 15.0,
+    "water_oil_ratio": 1.1,
+    "water_cost_per_bbl": 3.0,
+    "fixed_opex_per_year": 180000.0,
+    "successful_case_capex": 16500000.0,
+    "dry_hole_total_cost": 12000000.0,
+    "plugging_abandonment_cost": 400000.0,
+    "discount_rate": 0.10,
+    "first_production_year": 4,
+    "production_fractions": [0.25, 0.20, 0.15, 0.12, 0.09, 0.07, 0.05, 0.03, 0.025, 0.015]
+  },
+  "current_general_leasing_proxy": {
+    "status": "current_BLM_general_terms_not_final_March_2027_sale_terms",
+    "stated_parcel_acres": [960.0, 560.0, 560.0, 82.566, 100.0],
+    "minimum_bonus_per_chargeable_acre": 10.0,
+    "annual_rent_per_chargeable_acre_by_lease_year": [3.0, 3.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 15.0, 15.0],
+    "competitive_lease_term_years": 10,
+    "notes": [
+      "Each stated parcel acreage is rounded up to a whole chargeable acre for this proxy.",
+      "Administrative filing fees, competitive bonus uplift, title, G&G, and operating costs are excluded.",
+      "The final March 2027 sale notice and lease instruments control."
+    ]
+  },
+  "warnings": [
+    "March 2027 sale terms are not final.",
+    "The EIA 2027 WTI average is held flat across production years 4-13 as a constant-price sensitivity; it is not a long-term forecast.",
+    "The Alabama tax fraction is an intentionally conservative placeholder; actual privilege and production tax categories must be modeled by well status.",
+    "Lease acquisition and carrying costs are calculated separately and are not included in well NPV.",
+    "This is a 100 percent project-level, one-well screen rather than an investor IRR, MOIC, or working-interest waterfall.",
+    "No gas value, ad valorem or income tax, ORRI, promote, unit allocation, escalation, financing, workovers, appraisal, development wells, or disposal infrastructure is included.",
+    "The plugging and abandonment cost is an unvalidated assumption; bonding is financial assurance and not a liability cap.",
+    "Field EUR is not interchangeable with per-well EUR when multiple wells are required."
+  ],
+  "references": {
+    "baseline_wti_per_bbl": {
+      "source": "U.S. Energy Information Administration, Short-Term Energy Outlook, August 2026",
+      "metric": "2027 West Texas Intermediate Spot Average",
+      "url": "https://www.eia.gov/outlooks/steo/archives/aug26.pdf",
+      "local_file": "sources/raw_pdfs/EIA_STEO_August_2026.pdf",
+      "pdf_page": 33
+    }
+  }
+}

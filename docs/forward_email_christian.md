@@ -1,39 +1,36 @@
 # Forward email draft
 
-**Subject:** Conecuh lease review — Smackover geology, water/access issues, and economics
+**Subject:** Conecuh meeting — the new BLM record, December 9 deadline, and questions worth preserving
 
 Christian —
 
-I’m passing this along because it sits right at the intersection of eastern Gulf geology, federal-land process, coastal-plain water issues, and the Alabama/Florida work you cover at Healthy Gulf.
+I went back through the Conecuh work against BLM's new November document and the current reporting. I pulled the useful pieces into a meeting brief for tomorrow, including a suggested workflow from the meeting through a December 8 filing.
 
-I rebuilt the Conecuh oil-lease material as a source-linked technical review. The short version is that there is a legitimate regional Upper Jurassic petroleum system, but the public record does **not** yet establish a drillable, commercially sized Smackover prospect on any of the five proposed parcels.
+The most important new point is not a broad policy argument; it is a basic record conflict. Page 1 of BLM's November DNA says the five parcels total **2,262.566 acres**, while the five rows in Attachment 1 total **1,246.78 acres**—a difference of **1,015.786 acres**. The attachment also changes parcel acreages and legal-description details without explaining them. One tract is still `ES00019362-2`/Covington in the DNA but `ES00019364-3`/Escambia on BLM's August map.
 
-A few points jumped out:
+That gives the meeting a practical objective: turn local and technical knowledge into specific factual corrections and parcel-linked evidence, then ask BLM for one controlling set of legal descriptions, maps, acreage calculations, and stipulations. BLM's own page says unsupported support or opposition is not substantive; it wants specific flaws, corrections, alternative methods, or credible new research.
 
-- **The federal proposal is still moving.** BLM's March 2027 project remains in progress, the final sale notice is not out, and current BLM records conflict on the identifier and county for one 100-acre tract. Two other EOIs previously treated as a contiguous 1,120-acre block are actually separated.
-- **Smackover presence is not reservoir proof.** It is a facies- and diagenesis-controlled carbonate play. The productive regional analogs are localized, compartmentalized systems; a nearby penetration or even nearby production does not establish porous connected rock, movable oil, or trap size beneath a parcel.
-- **The agency outlook is cautious.** The Forest Service RFDS calls development potential low and models nine exploratory plus two development wells over 15 years. That is an environmental scenario—not an 11-well success forecast.
-- **Surface and water constraints affect feasibility, not just impact.** The selected alternative includes roughly 28,300 acres of no-surface-occupancy land. That can push pads off lease and add directional reach, roads, utilities, surveys, and delay. The EA also anticipates onsite tanks and tanker hauling for oil and produced brine, tying water cut directly to disposal capacity, truck traffic, road wear, spill exposure, and economic limit.
-- **The scale test is demanding.** Under a transparent one-well screen—$65.39 WTI, $4 differential, 12.5% royalty, 8% state-tax placeholder, $16.5 million success capital, first production in year four—the unrisked NPV10 break-even is about 1.03 million gross barrels. At $45 WTI it is about 2.20 million; the high-water case is about 1.40 million. A 175,000-barrel outcome is roughly negative $14.5 million NPV10.
-- **Exploration risk changes the hurdle.** With a $12 million dry-hole loss and 20% commercial probability, the simplified success branch needs about 3.87 million barrels for zero expected value. That is a hurdle calculation, not a reserve prediction, and it understates capital if a discovery needs appraisal or multiple producing wells.
+A few other points I would make sure are clear in the room:
 
-The clean public package is here:
+- The Healthy Gulf event is Tuesday, December 1, 5:30-6:30 p.m. at the NRCS Andalusia Service Center. It is a community meeting, not a BLM hearing.
+- The Conecuh comment period ends December 9. I would target December 8, save the submission ID, and download the receipt.
+- The July administrative appeal is no longer pending. IBLA dismissed it September 4 because BLM's June record was an interim, non-appealable step. The Board did not decide the environmental claims on their merits and said a later leasing decision will be appealable. Lindsay Reeves can clarify what needs to be preserved now for that later decision.
+- The November DNA uses a 2021 development scenario and describes exploration/production information only “as of 2019.” A focused question is what post-2019 well, production, infrastructure, price, and produced-water evidence BLM reviewed before finding no materially new circumstances in 2026.
+- BLM did refresh its species list and complete informal Fish and Wildlife Service consultation this fall. A strong comment should acknowledge that update, then identify remaining parcel-specific habitat, seasonal-use, prescribed-fire, riparian, access, or stipulation gaps.
 
-- [Repository](https://github.com/joshteyler2/conecuh-lease-briefing)
-- [Full technical brief](https://github.com/joshteyler2/conecuh-lease-briefing/blob/main/docs/technical_brief.md)
-- [Economics and assumptions](https://github.com/joshteyler2/conecuh-lease-briefing/tree/main/outputs/generated)
-- [Key claims and locators](https://github.com/joshteyler2/conecuh-lease-briefing/blob/main/data/key_claims.csv)
+The regional Smackover system is real, but that still does not prove a continuous reservoir or commercial accumulation beneath these parcels. Facies, diagenesis, trap, seal, charge, and connectivity all have to work locally. The Forest Service itself rates development potential low. Our one-well scale test lands near 1.03 million barrels for baseline NPV10 break-even and 1.40 million in a high-water case, which is why road access, directional reach, produced-water disposal, trucking, and actual infrastructure matter environmentally and commercially.
 
-Primary agency and geology links:
+Links:
 
-- [BLM March 2027 project](https://eplanning.blm.gov/Project-Home/?id=47B02CF0-4D6B-F111-A824-001DD800B811)
-- [Forest Service/BLM leasing-availability review](https://eplanning.blm.gov/Project-Home/?id=812EFD97-DA68-F111-A824-001DD804183B)
-- [USGS conventional Smackover assessment](https://doi.org/10.3133/fs20233046)
-- [Alabama overview of Little Cedar Creek and Brooklyn fields](https://www2.gsa.state.al.us/documents/misc_ogb/lcc_overview.pdf)
+- [Meeting and December 9 comment brief](https://github.com/joshteyler2/conecuh-lease-briefing/blob/main/docs/december_2026_meeting_and_comment_brief.md)
+- [Full Smackover, surface/water, and economics brief](https://github.com/joshteyler2/conecuh-lease-briefing/blob/main/docs/technical_brief.md)
+- [BLM Conecuh project page](https://eplanning.blm.gov/Project-Home/?id=47b02cf0-4d6b-f111-a824-001dd800b811)
+- [BLM comment form](https://eplanning.blm.gov/Participate-Now/?id=e35be043-23da-f111-a05a-001dd80652b0&ppid=47b02cf0-4d6b-f111-a824-001dd800b811)
+- [BLM document register and November DNA](https://eplanning.blm.gov/documents/?id=47b02cf0-4d6b-f111-a824-001dd800b811&spid=4db02cf0-4d6b-f111-a824-001dd800b811)
+- [September IBLA order](https://www.oha.doi.gov/IBLA/Dispositives/2026/Sep/2026-0211.pdf)
+- [Healthy Gulf meeting details](https://healthygulf.org/event/public-meeting-on-drilling-in-conecuh-national-forest/)
 
-One provenance note: Alabama OGB's GIS terms prohibit redistribution of its digital data and derived products without permission, so the public repository intentionally omits those exports and directs readers to the official portal. The conclusions are correspondingly explicit about what remains unresolved.
-
-I’d be interested in your read—especially on the NSO/directional-drilling implications, produced-water and trucking assumptions, and whether the Alabama/Florida cross-border context raises additional questions I have missed.
+My suggested division of labor is simple: Jimmy Stiles helps turn biological and prescribed-fire concerns into mapped, sourced evidence; Lindsay explains the procedural posture and preservation needs; and you keep the room focused on who will document, draft, review, and file each issue.
 
 Best,
 

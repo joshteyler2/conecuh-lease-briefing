@@ -6,6 +6,7 @@ Sanitized, shareable technical review of five proposed federal oil-and-gas parce
 
 ## Start here
 
+- [December 1 meeting and December 9 comment brief](docs/december_2026_meeting_and_comment_brief.md) — current reporting, the November DNA discrepancies, appeal status, and a practical meeting-to-comment workflow.
 - [Integrated technical brief](docs/technical_brief.md) — Smackover geology, parcel status, land/water context, economics, and next diligence.
 - [Forward email for Christian Wagley](docs/forward_email_christian.md) — a concise way to share the work.
 - [Key claim register](data/key_claims.csv) — claim state, source ID, and locator.
@@ -46,5 +47,5 @@ Federal and technical documents are linked rather than bundled. This keeps the r
 
 ## Important status note
 
-The BLM project remains in progress. The final sale notice, final parcel exhibits, title records, and parcel-specific stipulations control. Candidate interpretations are preliminary and must not be used as surveys, title descriptions, reserve estimates, environmental findings, or investment advice.
+The BLM project remains in progress, and comments on its November draft DNA are due December 9, 2026. The DNA's opening total of 2,262.566 acres does not reconcile to its 1,246.78-acre attachment table. The final sale notice, final parcel exhibits, title records, and parcel-specific stipulations control. Candidate interpretations are preliminary and must not be used as surveys, title descriptions, reserve estimates, environmental findings, or investment advice.
 

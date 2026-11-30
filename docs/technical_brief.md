@@ -3,6 +3,8 @@
 Cutoff: 2026-08-28  
 Status: preliminary technical review; not an investment recommendation, title opinion, legal or tax advice, reserve report, or environmental-impact finding.
 
+> **November 30 update:** Read the [December meeting and comment brief](december_2026_meeting_and_comment_brief.md) first. BLM's November DNA opened a comment period through December 9, changed the parcel table, and created a 1,015.786-acre conflict between its page 1 total and Attachment 1. The July appeal was dismissed September 4 on procedural jurisdiction grounds, without a merits ruling.
+
 ## Bottom line
 
 The evidence supports a working **regional** Upper Jurassic petroleum system. It does not yet establish a drillable, commercially sized Smackover prospect on any of the five proposed federal parcels.
